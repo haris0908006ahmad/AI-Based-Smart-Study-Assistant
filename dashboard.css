@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #273A48; /* Deep Navy Background */
+    color: #F4E0CE; /* Cream Text */
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 250px;
+    background-color: #1E2D38; /* Slightly darker navy for contrast */
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #E36D5D; /* Coral Logo */
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    flex-grow: 1;
+}
+
+    .nav-links li {
+        padding: 15px;
+        margin-bottom: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        transition: all 0.3s ease;
+    }
+
+        .nav-links li:hover {
+            background-color: #273A48;
+            transform: translateX(5px);
+        }
+
+        .nav-links li.active {
+            background-color: #E36D5D;
+            color: white;
+        }
+
+.logout-btn {
+    color: #F4E0CE;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+    .logout-btn:hover {
+        background-color: rgba(227, 109, 93, 0.2);
+        color: #E36D5D;
+    }
+
+/* Main Content Area */
+.main-content {
+    flex-grow: 1;
+    padding: 50px;
+    overflow-y: auto;
+}
+
+.header h1 {
+    color: #E36D5D;
+    margin-bottom: 5px;
+}
+
+.header p {
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+/* Upload Box Styling (Dashed border, rounded) */
+.upload-box {
+    background-color: rgba(244, 224, 206, 0.05);
+    border: 2px dashed #F4E0CE;
+    border-radius: 20px;
+    padding: 60px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    transition: all 0.3s ease;
+}
+
+    .upload-box:hover {
+        background-color: rgba(244, 224, 206, 0.1);
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+.upload-icon {
+    font-size: 50px;
+    color: #E36D5D;
+    margin-bottom: 15px;
+}
+
+.upload-box h3 {
+    margin-bottom: 5px;
+}
+
+.upload-box p {
+    opacity: 0.7;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Reusable Coral Button */
+.action-btn {
+    background-color: #E36D5D;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .action-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 15px rgba(227, 109, 93, 0.4);
+    }
+
+/* Output Box Styling */
+.output-box {
+    background-color: #F4E0CE;
+    color: #273A48;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+    .output-box h3 {
+        color: #E36D5D;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+.notes-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    min-height: 150px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.download-btn {
+    background-color: #273A48;
+    width: 100%;
+}
+
+    .download-btn:hover {
+        box-shadow: 0 8px 15px rgba(39, 58, 72, 0.4);
+    }

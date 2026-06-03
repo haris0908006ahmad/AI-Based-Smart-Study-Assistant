@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #273A48; /* Deep Navy Background */
+    color: #F4E0CE; /* Cream Text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow: hidden; /* Prevents background icons from causing scrollbars */
+}
+
+/* Background Icons Styling */
+.bg-icons i {
+    position: absolute;
+    color: #F4E0CE;
+    opacity: 0.04; /* Very transparent so it is barely visible */
+    font-size: 180px; /* Massive size */
+    z-index: 0;
+}
+
+.icon1 {
+    top: 5%;
+    left: 5%;
+    transform: rotate(-15deg);
+}
+
+.icon2 {
+    bottom: -5%;
+    right: 5%;
+    transform: rotate(20deg);
+}
+
+.icon3 {
+    top: 20%;
+    right: 10%;
+    transform: rotate(10deg);
+    font-size: 140px !important;
+}
+
+.icon4 {
+    bottom: 15%;
+    left: 10%;
+    transform: rotate(-25deg);
+}
+
+/* Main Container Styling */
+.mobile-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    text-align: center;
+    z-index: 1; /* Keeps the login box above the background icons */
+    background: transparent;
+}
+
+h1 {
+    color: #E36D5D; /* Coral Title */
+    margin-bottom: 5px;
+}
+
+p {
+    margin-bottom: 30px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Input Boxes: Now more rounded with smooth transitions */
+input {
+    padding: 15px; /* Slightly thicker for a modern look */
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 12px; /* Increased to make it highly rounded */
+    background-color: #F4E0CE;
+    color: #273A48;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease; /* Tells the browser to animate the hover */
+}
+
+    /* Hover Effect: Pops up and adds a drop shadow */
+    input:hover, input:focus {
+        transform: translateY(-4px); /* Moves the box up slightly */
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3); /* Creates a dark shadow underneath */
+    }
+
+.login-btn {
+    background-color: #E36D5D;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 12px; /* Matched the input boxes */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+    .login-btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 15px rgba(227, 109, 93, 0.4); /* Colored shadow for the button */
+    }
+
+/* New Toggle Text Styling */
+.toggle-text {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+    .toggle-text a {
+        color: #E36D5D;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .toggle-text a:hover {
+            color: #F4E0CE;
+        }

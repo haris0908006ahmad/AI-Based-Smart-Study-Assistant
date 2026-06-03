@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Assistant - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-brain"></i>
+            <h2>Study AI</h2>
+        </div>
+        <ul class="nav-links">
+            <li class="active"><i class="fa-solid fa-file-arrow-up"></i> Upload PDF</li>
+
+            <li><i class="fa-solid fa-folder-open"></i> My Notes</li>
+
+            <li><i class="fa-solid fa-layer-group"></i> Smart Flashcards</li>
+
+            <li><i class="fa-solid fa-list-check"></i> AI Quizzes</li>
+
+            <li><i class="fa-solid fa-calendar-days"></i> Study Planner</li>
+
+            <li><i class="fa-solid fa-chart-pie"></i> Progress Analytics</li>
+
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+        </ul>
+        <a href="login.html" class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Log Out</a>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>Generate AI Lecture Notes</h1>
+            <p>Upload your course material to automatically generate a summary.</p>
+        </div>
+
+        <div class="upload-box">
+            <form action="/upload" method="POST" enctype="multipart/form-data">
+                <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                <h3>Upload your PDF here</h3>
+
+                <input type="file" name="pdf_file" accept=".pdf" required style="margin: 20px auto; display: block;">
+
+                <button type="submit" class="action-btn">Extract & Generate Notes</button>
+            </form>
+        </div>
+
+        <<div class="output-box">
+    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> AI Summary</h3>
+    <div class="notes-content">
+        {% if ai_summary %}
+        <p style="white-space: pre-wrap;">{{ ai_summary }}</p>
+        {% else %}
+        <p>Your generated lecture notes will appear here...</p>
+        {% endif %}
+    </div>
+    <button class="action-btn download-btn">Save Notes</button>
+</div>
+    </div>
+
+</body>
+</html>
